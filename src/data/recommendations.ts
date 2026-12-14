@@ -4,6 +4,7 @@ import type { Recommendation } from "../types";
 export const recommendations: Recommendation[] = [
   {
     "name": "Ahmad Olapade",
+    "url": "https://www.linkedin.com/in/bolajahmad/",
     "role": "Events, Educational, Engineering",
     "relationship": "Worked together at Outliant · May 2024",
     "text": [
@@ -22,6 +23,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Ayorinde Oluwasina",
+    "url": "https://www.linkedin.com/in/ayoshina",
     "role": "Campaign Manager at Creator Match",
     "relationship": "Reported to Jeff directly · April 2024",
     "text": [
@@ -30,6 +32,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Joy Florentino-Krasnov, MSc.",
+    "url": "https://www.linkedin.com/in/joyflorentinokrasnov/",
     "role": "People Leader · HR Business Partner",
     "relationship": "Senior colleague · April 2024",
     "text": [
@@ -39,6 +42,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Victory Nwani",
+    "url": "https://www.linkedin.com/in/victory-nwani/",
     "role": "Software Engineer · React.js, Next.js, Vue.js · Azure & AWS certified",
     "relationship": "Reported to Jeff directly · November 2023",
     "text": [

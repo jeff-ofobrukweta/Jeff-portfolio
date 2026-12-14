@@ -28,7 +28,7 @@ export default function Recommendations() {
               <figcaption>
                 <span className="ava" aria-hidden="true">{initials(r.name)}</span>
                 <span className="who2">
-                  <b>{r.name}</b>
+                  <b>{r.url ? <a href={r.url} aria-label={`${r.name} on LinkedIn`}>{r.name}</a> : r.name}</b>
                   <span>{r.role}</span>
                   <span>{r.relationship}</span>
                 </span>

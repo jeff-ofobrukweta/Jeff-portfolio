@@ -41,6 +41,8 @@ export interface SkillGroup {
 
 export interface Recommendation {
   name: string;
+  /** LinkedIn profile, if known */
+  url?: string;
   /** Their headline, shortened */
   role: string;
   /** How we worked together, and when the recommendation was written */
