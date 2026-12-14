@@ -396,6 +396,7 @@ export const projects: Project[] = [
   },
   {
     "title": "Quickteller at Interswitch",
+    "url": "https://www.quickteller.com",
     "meta": "Software Engineer · 2018–2019 · payments",
     "featured": false,
     "filters": [
@@ -411,6 +412,19 @@ export const projects: Project[] = [
       "TypeScript",
       "JavaScript"
     ],
-    "images": []
+    "images": [
+      {
+        "src": "img/qt-1.jpg",
+        "alt": "Quickteller homepage with biller search"
+      },
+      {
+        "src": "img/qt-2.jpg",
+        "alt": "Quickteller Buy Airtime and Mobile Data form"
+      },
+      {
+        "src": "img/qt-3.jpg",
+        "alt": "Quickteller Send and Receive Money menu"
+      }
+    ]
   }
 ];
