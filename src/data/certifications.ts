@@ -14,6 +14,6 @@ export const certifications: Certification[] = [
   { title: "Programming with JavaScript", issuer: "Meta", date: "Oct 2026", credentialId: "CGIFNX5NJQ1I", url: coursera("CGIFNX5NJQ1I") },
   { title: "Introduction to Front-End Development", issuer: "Meta", date: "Oct 2026", credentialId: "JZCUBZA3TTJR", url: coursera("JZCUBZA3TTJR") },
   { title: "Claude 101", issuer: "Anthropic", date: "Jul 2026", url: "https://verify.skilljar.com/c/9c28ktotbryr", linkLabel: "Show credential" },
-  { title: "Reactive Architecture: Introduction to Reactive Systems", issuer: "IBM", date: "Mar 2019", url: li, linkLabel: "View on LinkedIn" },
+  { title: "Reactive Architecture: Introduction to Reactive Systems", issuer: "IBM", date: "Mar 2019", url: "https://courses.cognitiveclass.ai/certificates/edd912a03a12421ea9ad7ecd8d05ded0", linkLabel: "Show credential" },
   { title: "Bertelsmann Cloud Computing Challenge Scholarship", issuer: "Udacity", date: "Oct 2019", url: li, linkLabel: "View on LinkedIn" },
 ];
