@@ -35,8 +35,10 @@ src/
     skills.ts             toolkit groups
     certifications.ts     certificates
     career.ts             roles and dates for the timeline
+  hooks/useMotion.ts      scroll-reveal animations
   types.ts                shared TypeScript types
-  styles.css              all styles (responsive, light/dark, print)
+  styles.css              layout and visual styles (responsive, light/dark, print)
+  motion.css              transitions and animations
 public/img/               project screenshots (16:9 JPEGs)
 ```
 
@@ -49,5 +51,7 @@ public/img/               project screenshots (16:9 JPEGs)
 ## Notes
 
 - Fully responsive (tested at 360, 390, 768 and 1280 px wide) and supports light and dark mode.
+- Minimal motion: sections fade up on scroll, cards lift on hover, career bars grow in. All of it is off for visitors who prefer reduced motion, and in print.
+- Fonts: Airbnb Cereal where installed locally, otherwise DM Sans.
 - Print styles produce a compact A4 PDF version of the portfolio (File → Print → Save as PDF).
 - Screenshots of client websites are shown to illustrate projects I worked on; all trademarks belong to their owners.

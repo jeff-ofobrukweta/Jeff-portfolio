@@ -6,8 +6,10 @@ import Certifications from "./components/Certifications";
 import Career from "./components/Career";
 import Contact from "./components/Contact";
 import { profile } from "./data/profile";
+import { useMotion } from "./hooks/useMotion";
 
 export default function App() {
+  useMotion();
   return (
     <>
       <Nav />

@@ -13,7 +13,7 @@ export default function Career() {
           <h2>Career</h2>
           <p>Overlapping bars are real: contract and agency work often ran alongside a main role.</p>
         </div>
-        <div className="tl">
+        <div className="tl" id="tl">
           {career.map((j, i) => (
             <div className="row" key={j.company}>
               <div className="who">

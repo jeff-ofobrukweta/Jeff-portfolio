@@ -29,7 +29,7 @@ export default function Work() {
             </button>
           ))}
         </div>
-        <div className="grid">
+        <div className="grid" id="cases">
           {shown.map((p) => (
             <ProjectCard key={p.title} project={p} />
           ))}
