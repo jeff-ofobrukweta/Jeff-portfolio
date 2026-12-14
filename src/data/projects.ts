@@ -26,6 +26,7 @@ export const projects: Project[] = [
   },
   {
     "title": "Brooi",
+    "url": "https://brooi.com",
     "meta": "Founding Lead Frontend Developer · 2023–2025 · short-let booking, 30k+ listings",
     "featured": true,
     "filters": [
