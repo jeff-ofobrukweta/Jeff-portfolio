@@ -22,7 +22,20 @@ export const projects: Project[] = [
       "Design system",
       "CI/CD"
     ],
-    "images": []
+    "images": [
+      {
+        "src": "img/oxygen-1.jpg",
+        "alt": "Oxygen X Finance app on Google Play"
+      },
+      {
+        "src": "img/oxygen-2.jpg",
+        "alt": "Oxygen X personal loans section"
+      },
+      {
+        "src": "img/oxygen-3.jpg",
+        "alt": "Oxygen X Now buy-now-pay-later section"
+      }
+    ]
   },
   {
     "title": "Brooi",
