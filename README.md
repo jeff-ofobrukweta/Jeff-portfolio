@@ -1,6 +1,6 @@
-# Jefferson Ofobrukweta – Portfolio
+# Oghenerukevwe Jeff Ofobrukweta – Portfolio
 
-Personal portfolio of Jefferson Ofobrukweta, a front end and full stack engineer. Built with **React 18**, **TypeScript** and **Vite**.
+Personal portfolio of Oghenerukevwe Jeff Ofobrukweta, a front end and full stack engineer. Built with **React 18**, **TypeScript** and **Vite**.
 
 ## Getting started
 

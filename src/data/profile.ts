@@ -1,6 +1,6 @@
 export const profile = {
-  name: "Jefferson Ofobrukweta",
-  fullName: "Jefferson Rukevwe Ofobrukweta",
+  name: "Oghenerukevwe Jeff Ofobrukweta",
+  fullName: "Oghenerukevwe Jeff Ofobrukweta",
   headline: "Front end and full stack engineer who builds the thing himself",
   intro:
     "I build customer-facing web apps in TypeScript, React, Next.js and Vue, and the APIs and integrations behind them. Nine years across fintech, legal tech, travel and health: design systems, microfrontend platforms, headless CMS sites, payment and identity integrations, and mobile apps in React Native.",
