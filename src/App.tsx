@@ -1,0 +1,27 @@
+import Nav from "./components/Nav";
+import Hero from "./components/Hero";
+import Work from "./components/Work";
+import Toolkit from "./components/Toolkit";
+import Certifications from "./components/Certifications";
+import Career from "./components/Career";
+import Contact from "./components/Contact";
+import { profile } from "./data/profile";
+
+export default function App() {
+  return (
+    <>
+      <Nav />
+      <main>
+        <Hero />
+        <Work />
+        <Toolkit />
+        <Certifications />
+        <Career />
+        <Contact />
+      </main>
+      <footer>
+        <div className="wrap">{profile.fullName} · Front end and full stack engineer</div>
+      </footer>
+    </>
+  );
+}
