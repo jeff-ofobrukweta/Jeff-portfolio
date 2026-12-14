@@ -43,6 +43,7 @@ export function useMotion() {
     reveal(all(".filters"));
     reveal(all(".skills > div"));
     reveal(all(".cert"));
+    reveal(all(".rec"));
     reveal(all(".contact > *"));
 
     const tl = document.getElementById("tl");

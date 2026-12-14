@@ -38,3 +38,13 @@ export interface SkillGroup {
   title: string;
   items: string;
 }
+
+export interface Recommendation {
+  name: string;
+  /** Their headline, shortened */
+  role: string;
+  /** How we worked together, and when the recommendation was written */
+  relationship: string;
+  /** Quote, one string per paragraph */
+  text: string[];
+}

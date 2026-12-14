@@ -45,7 +45,9 @@ nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);fl
 nav b{font-family:'Airbnb Cereal App','Airbnb Cereal','DM Sans',sans-serif;font-size:22px;margin-right:auto}
 nav a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
 nav a:hover,nav a:focus-visible{color:var(--red)}
-@media(max-width:600px){nav .wrap{gap:4px 18px;padding-block:8px}nav b{flex:0 0 100%;font-size:18px}nav a{font-size:15px;padding:4px 0}}
+nav .links{display:flex;gap:20px}nav .links a{flex:none}
+section[id],header{scroll-margin-top:72px}
+@media(max-width:600px){nav .wrap{gap:2px;padding-block:8px 0}nav b{flex:0 0 100%;font-size:18px}nav .links{flex:0 0 100%;gap:18px;overflow-x:auto;scrollbar-width:none;padding-bottom:8px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}nav .links::-webkit-scrollbar{display:none}nav a{font-size:15px;padding:4px 0;white-space:nowrap}section[id]{scroll-margin-top:84px}}
 
 
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(24px,4vw,56px);align-items:center}
@@ -137,3 +139,19 @@ footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
 /* Added in React port */
 .inline-link{color:var(--red);font-weight:600}
 .contact-lead{font-size:18px;margin:14px 0 0;max-width:30em}
+
+/* Recommendations */
+.recs{columns:3 300px;column-gap:20px}
+.rec{break-inside:avoid;margin:0 0 20px;background:var(--bg);border:1px solid var(--line);border-radius:16px;padding:22px 22px 18px;display:flex;flex-direction:column;gap:16px}
+.rec blockquote{margin:0;position:relative;padding-top:22px}
+.rec blockquote::before{content:"\201C";position:absolute;top:-14px;left:-2px;font-size:56px;line-height:1;font-weight:800;color:var(--red);opacity:.9}
+.rec blockquote p{margin:0 0 10px;font-size:15.5px;line-height:1.6}
+.rec blockquote p:last-child{margin-bottom:0}
+.rec figcaption{display:flex;align-items:center;gap:12px;padding-top:14px;border-top:1px solid var(--line)}
+.ava{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,var(--red),var(--navy));box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--line)}
+.rec:nth-child(3n+2) .ava{background:linear-gradient(135deg,#01123D,#3b5bdb)}
+.rec:nth-child(3n) .ava{background:linear-gradient(135deg,#5b8cff,#0252FF)}
+.rec .who2{min-width:0;line-height:1.3}
+.rec .who2 b{display:block;font-size:15px}
+.rec .who2 span{display:block;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
+@media print{.recs{columns:3!important;column-gap:10px!important}.rec{padding:10px 12px!important;margin-bottom:10px!important;gap:8px!important;border-radius:10px!important}.rec blockquote{padding-top:12px!important}.rec blockquote::before{font-size:30px!important;top:-8px!important}.rec blockquote p{font-size:9.5px!important;margin-bottom:4px!important}.rec figcaption{padding-top:6px!important;gap:8px!important}.ava{width:26px!important;height:26px!important;font-size:10px!important}.rec .who2 b{font-size:10px!important}.rec .who2 span{font-size:8.5px!important}}

@@ -3,6 +3,7 @@ import Hero from "./components/Hero";
 import Work from "./components/Work";
 import Toolkit from "./components/Toolkit";
 import Certifications from "./components/Certifications";
+import Recommendations from "./components/Recommendations";
 import Career from "./components/Career";
 import Contact from "./components/Contact";
 import { profile } from "./data/profile";
@@ -18,6 +19,7 @@ export default function App() {
         <Work />
         <Toolkit />
         <Certifications />
+        <Recommendations />
         <Career />
         <Contact />
       </main>

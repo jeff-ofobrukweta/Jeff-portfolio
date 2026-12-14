@@ -10,8 +10,8 @@ nav a{transition:color .2s ease}
 .btn:not(.red):hover{background:var(--ink);color:var(--bg)}
 .filters button{transition:background-color .2s ease,color .2s ease,transform .15s ease}
 .filters button:active{transform:scale(.96)}
-.case,.cert{transition:transform .3s var(--ease),box-shadow .3s ease}
-.case:hover,.cert:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(1,18,61,.10)}
+.case,.cert,.rec{transition:transform .3s var(--ease),box-shadow .3s ease}
+.case:hover,.cert:hover,.rec:hover{transform:translateY(-4px);box-shadow:0 12px 28px rgba(1,18,61,.10)}
 .shot>img{transition:transform .6s var(--ease)}
 .case:hover .shot>img{transform:scale(1.03)}
 @keyframes fadein{from{opacity:0}to{opacity:1}}
@@ -30,4 +30,4 @@ html.motion .bar{transform-origin:left center;transform:scaleX(0)}
 html.motion .tl.in .bar{transform:none;animation:grow .9s var(--ease) backwards;animation-delay:calc(var(--d,0) * 60ms + 150ms)}
 html.motion .art.in .draw{animation:draw 1.1s var(--ease) backwards;animation-delay:.35s}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.case:hover,.cert:hover,.btn:hover{transform:none}.case:hover .shot>img{transform:none}}
-@media print{html.motion .rv,html.motion .bar{opacity:1!important;transform:none!important;animation:none!important}nav,.case,.cert{box-shadow:none!important}}
+@media print{html.motion .rv,html.motion .bar{opacity:1!important;transform:none!important;animation:none!important}nav,.case,.cert,.rec{box-shadow:none!important}}
