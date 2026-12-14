@@ -7,7 +7,7 @@ const remotes = [
 export default function ArchitectureDiagram() {
   return (
     <figure className="art" aria-label="Diagram of a Module Federation microfrontend architecture">
-      <svg viewBox="0 0 520 380" role="img" fill="none" stroke="#8fb0ff" strokeWidth={2} fontFamily="Figtree, sans-serif">
+      <svg viewBox="0 0 520 380" role="img" fill="none" stroke="#8fb0ff" strokeWidth={2} fontFamily="Airbnb Cereal App, DM Sans, sans-serif">
         <rect x={150} y={20} width={220} height={74} rx={8} fill="#fff" stroke="none" />
         <text x={260} y={52} textAnchor="middle" fill="#0252FF" stroke="none" fontSize={19} fontWeight={700}>Host shell</text>
         <text x={260} y={75} textAnchor="middle" fill="#01123D" stroke="none" fontSize={13}>routing · shared deps · auth</text>

@@ -3,8 +3,8 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:72px;scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Figtree,system-ui,sans-serif;overflow-x:clip}
-h1,h2,h3{font-family:Figtree,system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-0.03em;margin:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 'Airbnb Cereal App','Airbnb Cereal','DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Airbnb Cereal App','Airbnb Cereal','DM Sans',system-ui,sans-serif;font-weight:800;line-height:1.05;letter-spacing:-0.03em;margin:0}
 a{color:inherit}
 img,svg{max-width:100%;height:auto}
 .band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
@@ -42,7 +42,7 @@ footer{display:none}
 
 nav{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
 nav .wrap{display:flex;gap:20px;align-items:center;padding:12px max(5vw,16px);flex-wrap:wrap}
-nav b{font-family:Figtree,sans-serif;font-size:22px;margin-right:auto}
+nav b{font-family:'Airbnb Cereal App','Airbnb Cereal','DM Sans',sans-serif;font-size:22px;margin-right:auto}
 nav a{text-decoration:none;font-weight:500;font-size:15px;padding:8px 0}
 nav a:hover,nav a:focus-visible{color:var(--red)}
 @media(max-width:600px){nav .wrap{gap:4px 18px;padding-block:8px}nav b{flex:0 0 100%;font-size:18px}nav a{font-size:15px;padding:4px 0}}
@@ -57,7 +57,7 @@ nav a:hover,nav a:focus-visible{color:var(--red)}
 .btn:focus-visible{outline:3px solid var(--red);outline-offset:3px}
 .facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:30px}
 .facts div{font-size:14px;color:var(--mute)}
-.facts strong{display:block;font-family:Figtree,sans-serif;font-size:40px;color:var(--ink);line-height:1}
+.facts strong{display:block;font-family:'Airbnb Cereal App','Airbnb Cereal','DM Sans',sans-serif;font-size:40px;color:var(--ink);line-height:1}
 .art{background:var(--navy);border-radius:12px 0 0 12px;color:#fff;padding:clamp(18px,3vw,34px);margin-right:calc(-1*max(5vw,16px))}
 .art svg{width:100%;height:auto;display:block}
 .art p{margin:10px 0 0;font-size:14px;opacity:.95}
