@@ -38,3 +38,17 @@ export interface SkillGroup {
   title: string;
   items: string;
 }
+
+export interface Recommendation {
+  name: string;
+  /** Avatar image path under public/, if any */
+  photo?: string;
+  /** LinkedIn profile, if known */
+  url?: string;
+  /** Their headline, shortened */
+  role: string;
+  /** How we worked together, and when the recommendation was written */
+  relationship: string;
+  /** Quote, one string per paragraph */
+  text: string[];
+}

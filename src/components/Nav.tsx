@@ -5,6 +5,7 @@ const links = [
   { href: "#work", label: "Work" },
   { href: "#skills", label: "Skills" },
   { href: "#certs", label: "Certifications" },
+  { href: "#recs", label: "Recommendations" },
   { href: "#career", label: "Career" },
   { href: "#contact", label: "Contact" },
 ];
@@ -22,11 +23,13 @@ export default function Nav() {
     <nav aria-label="Main" className={scrolled ? "scrolled" : undefined}>
       <div className="wrap">
         <b>{profile.name}</b>
-        {links.map((l) => (
-          <a key={l.href} href={l.href}>
-            {l.label}
-          </a>
-        ))}
+        <div className="links">
+          {links.map((l) => (
+            <a key={l.href} href={l.href}>
+              {l.label}
+            </a>
+          ))}
+        </div>
       </div>
     </nav>
   );
