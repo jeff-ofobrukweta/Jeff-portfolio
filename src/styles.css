@@ -33,7 +33,7 @@ body{font-size:11px;line-height:1.45}
 .skills>div,.row{break-inside:avoid}
 .tl{gap:3px!important}.row{grid-template-columns:27em minmax(0,1fr)!important}.row .who{font-size:10px}.row .who span{font-size:9.5px}.track{height:12px!important}.axis{margin-left:calc(27em + 14px)!important;font-size:9.5px!important}
 #contact{border-radius:12px;padding:20px 24px!important}.contact h2{font-size:26px!important}.contact dl{font-size:12px!important}
-#skills,#contact,#career{break-inside:avoid}
+#contact,#career{break-inside:avoid}.sec-h{break-after:avoid}
 .row .who{white-space:nowrap;font-size:9.5px!important}.row .who span{font-size:9.5px!important}.row .who b,.row .who span{display:inline!important}.row .who span::before{content:" · "}
 footer{display:none}
 *{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
