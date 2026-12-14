@@ -26,7 +26,13 @@ export default function Recommendations() {
                 ))}
               </blockquote>
               <figcaption>
-                <span className="ava" aria-hidden="true">{initials(r.name)}</span>
+                <span className="ava" aria-hidden="true">
+                  {r.photo ? (
+                    <img src={`${import.meta.env.BASE_URL}${r.photo}`} alt="" width={44} height={44} loading="lazy" />
+                  ) : (
+                    initials(r.name)
+                  )}
+                </span>
                 <span className="who2">
                   <b>{r.url ? <a href={r.url} aria-label={`${r.name} on LinkedIn`}>{r.name}</a> : r.name}</b>
                   <span>{r.role}</span>

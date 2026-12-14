@@ -41,6 +41,8 @@ export interface SkillGroup {
 
 export interface Recommendation {
   name: string;
+  /** Avatar image path under public/, if any */
+  photo?: string;
   /** LinkedIn profile, if known */
   url?: string;
   /** Their headline, shortened */

@@ -4,6 +4,7 @@ import type { Recommendation } from "../types";
 export const recommendations: Recommendation[] = [
   {
     "name": "Ahmad Olapade",
+    "photo": "img/rec-ahmad.jpg",
     "url": "https://www.linkedin.com/in/bolajahmad/",
     "role": "Events, Educational, Engineering",
     "relationship": "Worked together at Outliant · May 2024",
@@ -14,6 +15,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Damilola Oyeyemi",
+    "photo": "img/rec-damilola.jpg",
     "role": "Senior Backend / Software Engineer · Node.js, TypeScript, AWS",
     "relationship": "Reported to Jeff directly · May 2024",
     "text": [
@@ -23,6 +25,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Ayorinde Oluwasina",
+    "photo": "img/rec-ayorinde.jpg",
     "url": "https://www.linkedin.com/in/ayoshina",
     "role": "Campaign Manager at Creator Match",
     "relationship": "Reported to Jeff directly · April 2024",
@@ -32,6 +35,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Joy Florentino-Krasnov, MSc.",
+    "photo": "img/rec-joy.jpg",
     "url": "https://www.linkedin.com/in/joyflorentinokrasnov/",
     "role": "People Leader · HR Business Partner",
     "relationship": "Senior colleague · April 2024",
@@ -42,6 +46,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Victory Nwani",
+    "photo": "img/rec-victory.jpg",
     "url": "https://www.linkedin.com/in/victory-nwani/",
     "role": "Software Engineer · React.js, Next.js, Vue.js · Azure & AWS certified",
     "relationship": "Reported to Jeff directly · November 2023",
@@ -52,6 +57,7 @@ export const recommendations: Recommendation[] = [
   },
   {
     "name": "Maureen Desmond",
+    "photo": "img/rec-maureen.jpg",
     "role": "Marketing Project Manager · Marketing Operations",
     "relationship": "Managed Jeff directly · November 2023",
     "text": [

@@ -151,6 +151,7 @@ footer{padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
 .ava{flex:none;width:44px;height:44px;border-radius:50%;display:grid;place-items:center;font-weight:700;font-size:15px;letter-spacing:.02em;color:#fff;background:linear-gradient(135deg,var(--red),var(--navy));box-shadow:0 0 0 3px var(--bg),0 0 0 4px var(--line)}
 .rec:nth-child(3n+2) .ava{background:linear-gradient(135deg,#01123D,#3b5bdb)}
 .rec:nth-child(3n) .ava{background:linear-gradient(135deg,#5b8cff,#0252FF)}
+.ava{overflow:hidden}.ava img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
 .rec .who2{min-width:0;line-height:1.3}
 .rec .who2 b{display:block;font-size:15px}.rec .who2 b a{text-decoration:none;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .25s ease,color .2s ease}.rec .who2 b a:hover,.rec .who2 b a:focus-visible{color:var(--red);background-size:100% 1px}
 .rec .who2 span{display:block;font-size:13px;color:var(--mute);overflow-wrap:anywhere}
