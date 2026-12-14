@@ -42,6 +42,14 @@ src/
 public/img/               project screenshots (16:9 JPEGs)
 ```
 
+## Deployment
+
+Every push to `main` builds the site and publishes it to GitHub Pages
+(`.github/workflows/deploy.yml`). The live site is at
+https://jeff-ofobrukweta.github.io/Jeff-portfolio/
+
+One-time setup: in the repository go to **Settings → Pages** and set **Source** to **GitHub Actions**.
+
 ## Updating content
 
 - **Add a project:** add an entry to `src/data/projects.ts` and put its screenshots in `public/img/`.

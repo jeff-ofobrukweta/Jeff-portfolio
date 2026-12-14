@@ -72,15 +72,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/claimsgate-1.jpg",
+        "src": "img/claimsgate-1.jpg",
         "alt": "Claims Gate homepage"
       },
       {
-        "src": "/img/claimsgate-2.jpg",
+        "src": "img/claimsgate-2.jpg",
         "alt": "Claims Gate campaign section with London Underground poster"
       },
       {
-        "src": "/img/claimsgate-3.jpg",
+        "src": "img/claimsgate-3.jpg",
         "alt": "Claims Gate tracking section"
       }
     ]
@@ -111,15 +111,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/winona-1.jpg",
+        "src": "img/winona-1.jpg",
         "alt": "Winona homepage hero"
       },
       {
-        "src": "/img/winona-2.jpg",
+        "src": "img/winona-2.jpg",
         "alt": "Winona how-it-works section"
       },
       {
-        "src": "/img/winona-3.jpg",
+        "src": "img/winona-3.jpg",
         "alt": "Winona symptoms section"
       }
     ]
@@ -149,15 +149,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/outliant-1.jpg",
+        "src": "img/outliant-1.jpg",
         "alt": "Outliant homepage"
       },
       {
-        "src": "/img/outliant-2.jpg",
+        "src": "img/outliant-2.jpg",
         "alt": "Outliant client results, including Winona"
       },
       {
-        "src": "/img/outliant-3.jpg",
+        "src": "img/outliant-3.jpg",
         "alt": "Outliant branding work for Winona"
       }
     ]
@@ -213,15 +213,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/dave-1.jpg",
+        "src": "img/dave-1.jpg",
         "alt": "Dave homepage hero"
       },
       {
-        "src": "/img/dave-2.jpg",
+        "src": "img/dave-2.jpg",
         "alt": "Dave ExtraCash section"
       },
       {
-        "src": "/img/dave-3.jpg",
+        "src": "img/dave-3.jpg",
         "alt": "Dave how to get ExtraCash steps"
       }
     ]
@@ -246,15 +246,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/boh-1.jpg",
+        "src": "img/boh-1.jpg",
         "alt": "Back of House homepage hero"
       },
       {
-        "src": "/img/boh-2.jpg",
+        "src": "img/boh-2.jpg",
         "alt": "Back of House vendor marketplace section"
       },
       {
-        "src": "/img/boh-3.jpg",
+        "src": "img/boh-3.jpg",
         "alt": "Back of House resources and articles"
       }
     ]
@@ -280,15 +280,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/proxify-1.jpg",
+        "src": "img/proxify-1.jpg",
         "alt": "Proxify homepage"
       },
       {
-        "src": "/img/proxify-2.jpg",
+        "src": "img/proxify-2.jpg",
         "alt": "The Proxify way section"
       },
       {
-        "src": "/img/proxify-3.jpg",
+        "src": "img/proxify-3.jpg",
         "alt": "Proxify how it works section"
       }
     ]
@@ -313,15 +313,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/nextlink-1.jpg",
+        "src": "img/nextlink-1.jpg",
         "alt": "NextLink Labs homepage"
       },
       {
-        "src": "/img/nextlink-2.jpg",
+        "src": "img/nextlink-2.jpg",
         "alt": "NextLink Labs three practices section"
       },
       {
-        "src": "/img/nextlink-3.jpg",
+        "src": "img/nextlink-3.jpg",
         "alt": "NextLink Labs case studies section"
       }
     ]
@@ -347,15 +347,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/chaka-1.jpg",
+        "src": "img/chaka-1.jpg",
         "alt": "Chaka stock trading web app landing page"
       },
       {
-        "src": "/img/chaka-2.jpg",
+        "src": "img/chaka-2.jpg",
         "alt": "Chaka SmartInvest homepage"
       },
       {
-        "src": "/img/chaka-3.jpg",
+        "src": "img/chaka-3.jpg",
         "alt": "Chaka own naira assets section"
       }
     ]
@@ -380,15 +380,15 @@ export const projects: Project[] = [
     ],
     "images": [
       {
-        "src": "/img/vulte-1.jpg",
+        "src": "img/vulte-1.jpg",
         "alt": "VULTe homepage hero"
       },
       {
-        "src": "/img/vulte-2.jpg",
+        "src": "img/vulte-2.jpg",
         "alt": "VULTe app screens for airtime and transfers"
       },
       {
-        "src": "/img/vulte-3.jpg",
+        "src": "img/vulte-3.jpg",
         "alt": "VULTe features section"
       }
     ]
