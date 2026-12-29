@@ -3,7 +3,7 @@ import type { Project } from "../types";
 export const projects: Project[] = [
   {
     "title": "Oxygen X Finance",
-    "meta": "Lead Frontend Engineer · 2025–2026 · finance platform, 1M+ users",
+    "meta": "Frontend Engineering Manager · 2025–2026 · finance platform, 1M+ users",
     "featured": true,
     "filters": [
       "arch"
@@ -13,11 +13,17 @@ export const projects: Project[] = [
       "Set up Module Federation: host and remote config, shared dependencies and routing",
       "Migrated the platform from a monolith to independently deployable microfrontends",
       "Built the full design system from brand specifications with the product designers",
-      "Built product features and shared components; worked on CI/CD, testing and performance"
+      "Built product features and shared components; worked on CI/CD, testing and performance",
+      "Made the checkout architecture decisions and built the checkout flow for customers and asset providers; owned the subscription integrations with Access Bank and Interswitch",
+      "Built Node.js REST endpoints for transaction records and worked on the ledger-service integration for transaction visibility and reconciliation",
+      "Traced customer-facing production issues on a third-party core-banking integration across service logs, separating outages from endpoint faults and bottlenecks",
+      "Helped replace a commercial logging service with a self-hosted open-source alternative, cutting logging costs by about 30%",
+      "Managed and coached 20 engineers, running sprint planning and retrospectives"
     ],
     "stack": [
       "React",
       "TypeScript",
+      "Node.js",
       "Module Federation",
       "Design system",
       "CI/CD"
@@ -52,6 +58,8 @@ export const projects: Project[] = [
     "bullets": [
       "Migrated the Vue/Nuxt front end to a domain-driven architecture in three months, splitting a monolithic store into domain-owned modules",
       "Built the integration rails and SDK connector toolkit (sandbox and production) that made Brooi a listing aggregator for Interswitch Quickteller Homes",
+      "Built Brooi Vision Intelligence, a TypeScript/Node.js and Fastify API running SigLIP 2, DINOv2 and OWLv2 on ONNX Runtime to classify listing photos, detect amenities and duplicates, and build room-by-room tours",
+      "Designed that service for load: worker-thread inference with a CPU-budget scheduler, rate limiting, load shedding, Prometheus metrics, health checks and an OpenAPI contract",
       "Built the hospitality mobile app in React Native",
       "Built HTML email templates from scratch and set up campaigns on HubSpot and Brevo"
     ],
@@ -60,6 +68,9 @@ export const projects: Project[] = [
       "Nuxt",
       "Pinia",
       "SDK design",
+      "Node.js",
+      "Fastify",
+      "ONNX Runtime",
       "React Native",
       "HubSpot"
     ],
@@ -76,13 +87,17 @@ export const projects: Project[] = [
     "problem": "Solicitors need dependable tools to file claims and follow them through to resolution.",
     "bullets": [
       "Build the tools solicitors use to file claims and track their progress",
-      "Work end to end in one codebase: Vue.js with Pinia, a Next.js server layer and Firebase"
+      "Work end to end in one monorepo: Vue.js with Pinia, a Next.js server layer and Firebase",
+      "Write and run Firebase Cloud Functions, including the data-migration functions the platform relies on",
+      "Ship federated microfrontend work with Claude Code, reviewing all generated code before release"
     ],
     "stack": [
       "Vue.js",
       "Pinia",
       "Next.js",
-      "Firebase"
+      "Firebase",
+      "Cloud Functions",
+      "Claude Code"
     ],
     "images": [
       {
@@ -141,7 +156,7 @@ export const projects: Project[] = [
   {
     "title": "Outliant",
     "url": "https://outliant.com",
-    "meta": "Fullstack Engineer · 2021–2024 · digital agency",
+    "meta": "Senior Full Stack Software Engineer · 2021–2024 · digital agency, acquired by Ignite Visibility in 2025",
     "featured": false,
     "filters": [
       "cms",
@@ -152,12 +167,17 @@ export const projects: Project[] = [
       "Worked on five client and venture projects at once, including Outliant's own website",
       "Led the headless Contentful integration for the engineering workshop",
       "Built all marketing email templates and campaign setup; implemented technical SEO for clients",
-      "Built internal tools for clients and for managing Outliant's ventures"
+      "Built internal tools for clients and for managing Outliant's ventures, including Back of House tools in Webflow and WordPress",
+      "Ran client workloads on Docker and Kubernetes on AWS (EC2, then Amazon EKS) with YAML manifests and Helm, alongside CodePipeline, ECR, Amplify and CloudFront",
+      "For Relishworks, hosted the dashboard on Google Compute Engine with Secret Manager, PostgreSQL and Redis, set up logging and telemetry, and moved CI/CD to GitHub Actions",
+      "As domain lead, interviewed and hired engineers to scale client teams; built ETL pipelines and wrote PHP on MySQL test-first with PHPUnit and Pest"
     ],
     "stack": [
       "Contentful",
       "Next.js",
       "Nuxt",
+      "Kubernetes",
+      "AWS",
       "SEO",
       "Email"
     ],
@@ -417,13 +437,20 @@ export const projects: Project[] = [
     ],
     "problem": "A national payments app needed new features and better reliability.",
     "bullets": [
-      "Built new features and fixed bugs in a team of 10",
+      "Built new features and fixed bugs in a 12-person team, using React (class components), Redux and TypeScript with reusable Material UI components",
+      "Worked on high-volume, near-real-time transaction processing with Apache Spark, message queues and Spring Boot APIs",
+      "Built a React dashboard receiving live transaction updates over Server-Sent Events, with Redux, Material UI and Chart.js",
+      "Added Redis caching with Spring Data Redis; used Spring Data JPA, JUnit 5, GraphQL and REST integrations, and SQL stored procedures",
+      "Migrated Jenkins workflows to Azure DevOps Pipelines, writing the YAML configuration from scratch",
       "Contributed to architecture decisions to improve reliability and reduce latency"
     ],
     "stack": [
       "React",
       "TypeScript",
-      "JavaScript"
+      "Java",
+      "Spring Boot",
+      "Apache Spark",
+      "Azure DevOps"
     ],
     "images": [
       {
