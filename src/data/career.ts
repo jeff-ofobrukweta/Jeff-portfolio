@@ -10,7 +10,7 @@ export const career: Job[] = [
   },
   {
     "company": "Oxygen X Finance",
-    "role": "Lead Frontend Engineer",
+    "role": "Frontend Engineering Manager",
     "start": 2025.92,
     "end": 2026.67
   },
@@ -40,7 +40,7 @@ export const career: Job[] = [
   },
   {
     "company": "Outliant",
-    "role": "Fullstack Engineer",
+    "role": "Senior Full Stack Software Engineer",
     "start": 2021.33,
     "end": 2024.17
   },
@@ -61,6 +61,12 @@ export const career: Job[] = [
     "role": "Frontend Engineer (contract)",
     "start": 2020.58,
     "end": 2020.83
+  },
+  {
+    "company": "Upwork",
+    "role": "Software Engineer (freelance)",
+    "start": 2020.25,
+    "end": 2020.58
   },
   {
     "company": "Interswitch",
